@@ -1,5 +1,5 @@
 Welcome to the mck wiki!
-# Mint Construction Kit ROADMAP
+# Mint Construction Kit Roadmap
 
 Text Mode:
 - finish text mode st mint
