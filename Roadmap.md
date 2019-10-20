@@ -5,7 +5,7 @@ Text Mode:
 - finish text mode st mint
 - test ethernec NIC
 - cross compile nweb
-- cross compile suckless core tools or minix 1.6
+- install sparemint rpms
 
 Graphical Mode:
 - fix tos2win shell window
