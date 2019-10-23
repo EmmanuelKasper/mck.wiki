@@ -8,5 +8,5 @@ Text Mode:
 - install sparemint rpms
 
 Graphical Mode:
-- fix tos2win shell window
+- replace okami shell with command.tos
 - maybe: add demo programs to show multitasking capabilities (2048 ...)
