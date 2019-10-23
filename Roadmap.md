@@ -8,5 +8,4 @@ Text Mode:
 - install sparemint rpms
 
 Graphical Mode:
-- replace okami shell with command.tos
-- maybe: add demo programs to show multitasking capabilities (2048 ...)
+ - distribute disk image
