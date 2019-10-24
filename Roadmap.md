@@ -10,3 +10,7 @@ Text Mode:
 Graphical Mode:
  - try out oaesis
  - try out myAes
+
+Build Environment:
+ - serial console with hatari
+
