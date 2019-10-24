@@ -13,4 +13,5 @@ Graphical Mode:
 
 Build Environment:
  - serial console with hatari
+ - serial console with freemint
 
