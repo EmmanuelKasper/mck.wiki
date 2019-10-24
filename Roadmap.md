@@ -8,4 +8,5 @@ Text Mode:
 - install sparemint rpms
 
 Graphical Mode:
- - distribute disk image
+ - try out oaesis
+ - try out myAes
