@@ -4,6 +4,7 @@ Welcome to the mck wiki!
 Text Mode:
 - test ethernec NIC
 - cross compile nweb
+- disk image with scsitools (hushi) for real hatari and cbhd for atari ?
 - install sparemint rpms
 
 Graphical Mode:
