@@ -5,7 +5,7 @@ Text Mode:
 - test ethernec NIC
 - cross compile nweb
 - disk image with scsitools (hushi) for real hatari and cbhd for atari ?
-- install sparemint rpms
+- install pdksh and other sparemint rpms
 
 Graphical Mode:
  - try out oaesis
