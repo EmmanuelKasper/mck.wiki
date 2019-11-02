@@ -1,6 +1,11 @@
 Welcome to the mck wiki!
 # Mint Construction Kit Roadmap
 
+General:
+- replace command.tos with emutos in VT52 mode
+- create make release target to create a disk image and upload it to subsole.org
+- release new disk 
+
 Text Mode:
 - test ethernec NIC
 - cross compile nweb
