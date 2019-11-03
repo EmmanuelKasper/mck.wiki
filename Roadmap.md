@@ -2,7 +2,7 @@ Welcome to the mck wiki!
 # Mint Construction Kit Roadmap
 
 General:
-- replace PP HD driver with AHDI driver for imageinstall
+- replace PP HD driver with AHDI driver for imageinstall target
 - send pull request to Hatari about mounting a disk image as non privileged user with parted and udisks tools
 - create make release target to create a disk image and upload it to subsole.org
 
