@@ -2,9 +2,8 @@ Welcome to the mck wiki!
 # Mint Construction Kit Roadmap
 
 General:
-- replace PP HD driver with AHDI driver for imageinstall target so we have a faster boot and ready to use disk images ?
-- disk image with scsitools (hushi) for real atari and cbhd for hatari ? 
-- send pull request to Hatari about mounting a disk image as non privileged user with parted and udisks tools
+- send pull request to Hatari about mounting an atari partitioned disk image as non privileged user with parted and udisks tools
+- replace PP HD driver with scsi tools for imageinstall target so we have a faster boot and ready to use disk images ? make test target could use emutos
 - create make release target to create a disk image and upload it to subsole.org
 
 Text Mode:
