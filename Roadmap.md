@@ -4,7 +4,6 @@ Welcome to the mck wiki!
 General:
 - send pull request to Hatari about mounting an atari partitioned disk image
 - replace ahdi / pp driver with scsi tools, so we have XHDI boot and ready to use disk images ? make test target could use emutos
-- create make release target to create a disk image and upload it to subsole.org
 
 Text Mode:
 - test ethernec NIC
