@@ -3,7 +3,7 @@ Welcome to the mck wiki!
 
 General:
 - send pull request to Hatari about mounting an atari partitioned disk image
-- try to preload Freemint with Emutos
+- try to preload Freemint with Emutos, so we have opensource reliable XHDI drivers
 
 Text Mode:
 - test ethernec NIC
