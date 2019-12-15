@@ -2,10 +2,10 @@ Welcome to the mck wiki!
 # Mint Construction Kit Roadmap
 
 General:
+- report Ethernec NIC problems status
+- try to preload Freemint with Emutos, so we have opensource reliable XHDI drivers
 - install cross compiled sash
 - send pull request to Hatari about mounting an atari partitioned disk image
-- try to preload Freemint with Emutos, so we have opensource reliable XHDI drivers
-- report Ethernec NIC problems status
 
 Text Mode:
 - cross compile nweb
