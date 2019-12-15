@@ -8,7 +8,7 @@ General:
 Text Mode:
 - test ethernec NIC
 - cross compile nweb
-- install pdksh and other sparemint rpms
+- install cross compiled sash
 
 Graphical Mode:
  - try out oaesis
