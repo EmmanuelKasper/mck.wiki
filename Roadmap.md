@@ -2,6 +2,7 @@ Welcome to the mck wiki!
 # Mint Construction Kit Roadmap
 
 General:
+- report debug_level = TRACE_LEVEL; mismatch in init.c with documentation
 - report Ethernec NIC problems status
 - try to preload Freemint with Emutos, so we have opensource reliable XHDI drivers
 - install cross compiled sash
