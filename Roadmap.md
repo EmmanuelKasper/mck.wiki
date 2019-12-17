@@ -5,6 +5,7 @@ General:
 - report Ethernec NIC problems status
 - try to preload Freemint with Emutos, so we have opensource reliable XHDI drivers
 - send pull request to Hatari about mounting an atari partitioned disk image
+- cross compile mksh
 
 Text Mode:
 - cross compile nweb
