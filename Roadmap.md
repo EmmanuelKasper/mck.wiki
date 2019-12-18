@@ -3,7 +3,7 @@ Welcome to the mck wiki!
 
 General:
 - report Ethernec NIC problems status
-- report log discrepance in Toswin2 Console Configuration ( U:/RAM/ does not exist)
+- report log mismatch in Toswin2 Console Configuration ( U:/RAM/ does not exist)
 - try to preload Freemint with Emutos, so we have opensource reliable XHDI drivers
 - send pull request to Hatari about mounting an atari partitioned disk image
 - make cross compiled ksh works
