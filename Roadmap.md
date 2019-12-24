@@ -2,9 +2,9 @@ Welcome to the mck wiki!
 # Mint Construction Kit Roadmap
 
 General:
+- compile Toswin2 with libcmini
 - report Ethernec NIC problems status
 - report log mismatch in Toswin2 Console Configuration ( U:/RAM/ does not exist)
-- compile Toswin2 with libcmini
 - try to preload Freemint with Emutos, so we have opensource reliable XHDI drivers
 - send pull request to Hatari about mounting an atari partitioned disk image
 - add mksh, cheapsed (csed), ncurses-bin, alias grep to shell function with sed
