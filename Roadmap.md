@@ -7,7 +7,7 @@ General:
 - compile Toswin2 with libcmini
 - try to preload Freemint with Emutos, so we have opensource reliable XHDI drivers
 - send pull request to Hatari about mounting an atari partitioned disk image
-- add mksh, grep and cheapsed (csed) to ST Mint
+- add mksh, cheapsed (csed) to ST Mint, alias grep to sed
 
 Text Mode:
 - cross compile nweb
