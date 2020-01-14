@@ -4,7 +4,7 @@ Welcome to the mck wiki!
 General:
 Target 1.2:
 - compile Toswin2 with libcmini
-- add mksh, cheapsed (csed), ncurses-bin, alias grep to shell function with sed
+- add ncurses-bin
 - bootlog by default
 
 Target 1.3:
