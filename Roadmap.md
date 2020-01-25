@@ -4,7 +4,6 @@ Welcome to the mck wiki!
 General:
 Target 1.2:
 - compile Toswin2 with libcmini
-- bootlog by default
 
 Target 1.3:
 - report Ethernec NIC problems status
