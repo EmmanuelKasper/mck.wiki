@@ -1,14 +1,10 @@
 Welcome to the mck wiki!
 # Mint Construction Kit Roadmap
 
-General:
-Target 1.2:
-- compile Toswin2 with libcmini
-
 Target 1.3:
+- send pull request to Hatari about mounting an atari partitioned disk image
 - report Ethernec NIC problems status
 - try to preload Freemint with Emutos, so we have opensource reliable XHDI drivers
-- send pull request to Hatari about mounting an atari partitioned disk image
 
 Text Mode:
 - cross compile nweb
@@ -20,4 +16,7 @@ Graphical Mode:
 Build Environment:
  - serial console with hatari
  - serial console with real STE
+
+Missed targets:
+ - compile Toswin2 with libcmini
 
