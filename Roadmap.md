@@ -7,6 +7,7 @@ Target 1.3:
 
 Text Mode:
 - cross compile nweb
+- cross terminal emulator
 
 Graphical Mode:
  - try out oaesis
