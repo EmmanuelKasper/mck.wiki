@@ -8,6 +8,7 @@ Target 1.3:
 Text Mode:
 - cross compile nweb
 - cross compile serial terminal emulator like https://en.wikipedia.org/wiki/Tip_(Unix_utility)
+- cross compile more from heirloom tools
 
 Graphical Mode:
  - try out oaesis
