@@ -4,7 +4,6 @@ Welcome to the mck wiki!
 Target 1.3:
 - send pull request to Hatari about mounting an atari partitioned disk image
 - report Ethernec NIC problems status
-- try to preload Freemint with Emutos, so we have opensource reliable XHDI drivers
 
 Text Mode:
 - cross compile nweb
