@@ -1,16 +1,12 @@
 Welcome to the mck wiki!
 # Mint Construction Kit Roadmap
 
-Community:
-- send pull request to Hatari about mounting an atari partitioned disk image
-- report Ethernec NIC broken on FreeMint/68000
-
 Target 1.3:
 - cross compile nweb
 - cross compile serial terminal emulator like `cu` or `tip` https://en.wikipedia.org/wiki/Tip_(Unix_utility)
 - cross compile `more` from heirloom tools via pkgsrc
 
-Target 1.4
+Target 1.4:
 - port ls and grep from xv6 or minix
 
 Graphical Mode:
@@ -24,3 +20,7 @@ Build Environment:
 Missed targets:
  - compile Toswin2 with libcmini
 
+Community:
+- send pull request to Hatari about mounting an atari partitioned disk image
+- report Ethernec NIC broken on FreeMint/68000
+- mention use of mksh to upstream users
