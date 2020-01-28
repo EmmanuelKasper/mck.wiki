@@ -23,4 +23,4 @@ Missed targets:
 Community:
 - send pull request to Hatari about mounting an atari partitioned disk image
 - report Ethernec NIC broken on FreeMint/68000
-- mention use of mksh to upstream users
+- mention use of mksh in ST Mint to upstream mksh authors
