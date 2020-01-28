@@ -4,10 +4,9 @@ Welcome to the mck wiki!
 Target 1.3:
 - cross compile nweb
 - cross compile serial terminal emulator like `cu` or `tip` https://en.wikipedia.org/wiki/Tip_(Unix_utility)
-- cross compile `more` from heirloom tools via pkgsrc
 
 Target 1.4:
-- port ls and grep from xv6 or minix
+- port `ls`, `more` and `grep` from xv6, minix or heirloom tools
 
 Graphical Mode:
  - try out oaesis
