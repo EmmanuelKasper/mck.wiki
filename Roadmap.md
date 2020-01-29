@@ -22,4 +22,3 @@ Missed targets:
 Community:
 - send pull request to Hatari about mounting an atari partitioned disk image
 - report Ethernec NIC broken on FreeMint/68000
-- report missing tw100-m definition in terminfo
