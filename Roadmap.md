@@ -15,9 +15,8 @@ Build Environment:
  - serial console with hatari
  - serial console with real STE
 
-Missed targets:
- - compile Toswin2 with libcmini
-
 Community:
-- send pull request to Hatari about mounting an atari partitioned disk image
-- report Ethernec NIC broken on FreeMint/68000
+- Debian: report udiskctl loop mount bug
+- Freemint: report missing ethernec driver from tree
+- Freemint: propose disk image distribution
+- Hatari: improve mount hard disk partition image
