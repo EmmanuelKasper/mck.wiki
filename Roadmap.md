@@ -2,6 +2,8 @@ Welcome to the mck wiki!
 # Mint Construction Kit Roadmap
 
 Target 1.3:
+- remove sash shell
+- mention dependency on BSD make, remove GNU make constructs
 - add `grep`, and `term` from Minix 3
 
 Target 1.4:
