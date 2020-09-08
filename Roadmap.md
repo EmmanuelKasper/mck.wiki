@@ -2,6 +2,7 @@ Welcome to the mck wiki!
 # Mint Construction Kit Roadmap
 
 Target 1.3:
+- build with mtools
 - add `grep`, and `term` from Minix 3
 
 Target 1.4:
@@ -16,7 +17,7 @@ Build Environment:
  - serial console with real STE
 
 Community:
-- Debian: report udiskctl loop mount bug
+- utils-linux: does not proper detect GEMDOS FAT FS
 - Freemint: report missing ethernec driver from tree
 - Freemint: propose disk image distribution
 - Hatari: improve mount hard disk partition image
