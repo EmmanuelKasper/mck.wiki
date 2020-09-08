@@ -19,6 +19,7 @@ Build Environment:
 
 Community:
 - utils-linux: does not proper detect GEMDOS FAT FS
+- Freemint: report broken serial port driver
 - Freemint: report missing ethernec driver from tree
 - Freemint: propose disk image distribution
 - Hatari: improve mount hard disk partition image
