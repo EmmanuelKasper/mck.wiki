@@ -3,6 +3,7 @@ Welcome to the mck wiki!
 
 Target 1.3:
 - build with mtools
+- disable serial port driver
 - add `grep`, and `term` from Minix 3
 
 Target 1.4:
