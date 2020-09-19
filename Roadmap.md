@@ -14,6 +14,7 @@ Target 1.3
 
 Target 1.4
 ----------
+- strip symbols from build minix commands
 - build with mtools
 - add `nweb` web server
 
