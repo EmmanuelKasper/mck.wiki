@@ -5,6 +5,7 @@ Target 1.3:
 - build with mtools
 - disable FreeMint serial port driver
 - add `grep`, and `term` from Minix 3
+- add directory hierarchy for `term` locks
 
 Target 1.4:
 - add `nweb` web server
