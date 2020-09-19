@@ -2,12 +2,12 @@ Welcome to the mck wiki!
 # Mint Construction Kit Roadmap
 
 Target 1.3:
-- build with mtools
-- disable FreeMint serial port driver
-- add `grep`, and `term` from Minix 3
-- add directory hierarchy for `term` locks
+- disable FreeMint serial port driver: done
+- add `grep`, and `term` from Minix 3: done
+- add directory hierarchy for `term` locks: done
 
 Target 1.4:
+- build with mtools
 - add `nweb` web server
 
 Graphical Mode:
