@@ -4,8 +4,13 @@ Mint Construction Kit (MCK) Roadmap
 Target 1.4
 ----------
 - strip symbols from build minix commands
-- build with mtools
+- copy to card image with mtools
+- add music demo with audio driver command
+
+Target 1.5
+----------
 - add `nweb` web server
+- replace GNU coreutils with minix utils ?
 
 Graphical Mode:
  - try out oaesis
