@@ -3,9 +3,11 @@ Mint Construction Kit (MCK) Roadmap
 
 Target 1.4
 ----------
-- replace 128MB disk image with 1GB version
+Foundation:
 - copy to card image with mtools
+- replace 128MB disk image with 1GB version
 - strip symbols from built minix commands
+Features:
 - add background image to mono desktop
 - add music demo with audio driver command
 
