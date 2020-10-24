@@ -6,6 +6,7 @@ Target 1.4
 - replace 128MB disk image with 1GB version
 - copy to card image with mtools
 - strip symbols from built minix commands
+- add background image to mono desktop
 - add music demo with audio driver command
 
 Target 1.5
