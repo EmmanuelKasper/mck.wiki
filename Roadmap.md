@@ -3,8 +3,9 @@ Mint Construction Kit (MCK) Roadmap
 
 Target 1.4
 ----------
-- strip symbols from build minix commands
+- replace 128MB disk image with 1GB version
 - copy to card image with mtools
+- strip symbols from built minix commands
 - add music demo with audio driver command
 
 Target 1.5
@@ -21,7 +22,8 @@ Build Environment:
  - serial console with real STE
 
 Community:
-- utils-linux: does not proper detect GEMDOS FAT FS
 - Freemint: report missing ethernec driver from tree
 - Freemint: propose disk image distribution
 - Hatari: improve mount hard disk partition image
+- ask PP about source code of the STEBPL
+- ask Claus Brod about CHBD source code
