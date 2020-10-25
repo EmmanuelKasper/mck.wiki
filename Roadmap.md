@@ -5,7 +5,7 @@ Target 1.4
 ----------
 Foundation:
 - copy to card image with mtools
-- replace 128MB disk image with 1GB version
+- replace 128MB disk image with 512MB version, 4 partitions of 127MB
 - strip symbols from built minix commands
 Features:
 - add background image to mono desktop
