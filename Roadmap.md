@@ -29,6 +29,6 @@ Community:
 - Debian/m68k: report problems about mkfs.vfat -A refusing to create a partion (#hidden does not fit in 16 bits)
 - Freemint: report missing ethernec driver from tree
 - Freemint: propose disk image distribution
-- Hatari: improve mount hard disk partition image
+- Hatari: improve mount hard disk partition image documentation
 - ask PP about source code of the STEBPL
 - ask Claus Brod about CHBD source code
