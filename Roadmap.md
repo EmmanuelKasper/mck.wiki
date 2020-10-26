@@ -25,6 +25,8 @@ Build Environment:
  - serial console with real STE
 
 Community:
+- FreeMint/EmuTOS: report findings about logical sector size > 4096 when the partition is larger than 256MB
+- Debian/m68k: report problems about mkfs.vfat -A refusing to create a partion (#hidden does not fit in 16 bits)
 - Freemint: report missing ethernec driver from tree
 - Freemint: propose disk image distribution
 - Hatari: improve mount hard disk partition image
