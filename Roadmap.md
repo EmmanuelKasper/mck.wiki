@@ -8,6 +8,7 @@ Foundation:
 - <del>replace 128MB disk image with 512MB version, 4 partitions of 127MB</del>
 
 Features:
+- upgrade script to upgrade an existing st mint installation
 - add background image to mono desktop
 - add music demo with audio driver command
 
