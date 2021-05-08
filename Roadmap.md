@@ -9,8 +9,9 @@ Foundation:
 
 Features:
 - <del>upgrade script to upgrade an existing st mint installation</del>
+- add shell script to play music files via /dev/audio
+- add music demo file
 - add background image to mono desktop
-- add music demo with audio driver command
 
 Target 1.5
 ----------
