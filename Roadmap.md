@@ -27,7 +27,6 @@ Build Environment:
  - serial console with real STE
 
 Community:
-- Hatari: pull request about python warning
 - Debian/m68k: report problems about mkfs.vfat -A refusing to create a partion (#hidden does not fit in 16 bits)
 - FreeMint/EmuTOS: report findings about logical sector size > 4096 when the partition is larger than 128MB
 - Freemint: report missing ethernec driver from tree
