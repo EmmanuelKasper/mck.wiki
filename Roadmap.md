@@ -10,6 +10,7 @@ Foundation:
 Features:
 - <del>upgrade script to upgrade an existing st mint installation</del>
 - <del>add shell script to play music files via /dev/audio</del>
+- use EmuTos icons with Teradesk
 - add music demo file
 - add background image to mono desktop
 
