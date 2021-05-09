@@ -9,7 +9,7 @@ Foundation:
 
 Features:
 - <del>upgrade script to upgrade an existing st mint installation</del>
-- add shell script to play music files via /dev/audio
+- <del>add shell script to play music files via /dev/audio</del>
 - add music demo file
 - add background image to mono desktop
 
