@@ -1,6 +1,12 @@
 Mint Construction Kit (MCK) Roadmap
 ===================================
 
+Long term
+---------
+- use FreeMint Hatari build to use TOS FAT driver
+- use new builds coming from github actions
+- use EmuTos icons with Teradesk
+
 Target 1.4
 ----------
 Foundation:
@@ -10,8 +16,6 @@ Foundation:
 Features:
 - <del>upgrade script to upgrade an existing st mint installation</del>
 - <del>add shell script to play music files via /dev/audio</del>
-- use new builds coming from github actions
-- use EmuTos icons with Teradesk
 - add music demo file
 - add background image to mono desktop
 
