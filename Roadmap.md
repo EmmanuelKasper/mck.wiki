@@ -14,8 +14,9 @@ Foundation:
 - <del>replace 128MB disk image with 512MB version, 4 partitions of 127MB</del>
 
 Features:
+- rebase on latest freemint snapshot
 - report `-DOLDTOSFS		use GEMDOS FS instead of real FAT XFS (pending removal)` in FreeMint KERNELDEFS
-- <del>use GEMDOS FAT driver instead of FreeMint VFAT driver</del>
+- <del>use GEMDOS FAT driver instead of freemint VFAT driver</del>
 - <del>upgrade script to upgrade an existing st mint installation</del>
 - <del>add shell script to play music files via /dev/audio</del>
 - <del>add music demo file
