@@ -3,7 +3,7 @@ Mint Construction Kit (MCK) Roadmap
 
 Long term
 ---------
-- use FreeMint Hatari build to use TOS FAT driver
+
 - use new builds coming from github actions
 - use EmuTos icons with Teradesk
 
@@ -14,9 +14,11 @@ Foundation:
 - <del>replace 128MB disk image with 512MB version, 4 partitions of 127MB</del>
 
 Features:
+- report `-DOLDTOSFS		use GEMDOS FS instead of real FAT XFS (pending removal)` in FreeMint KERNELDEFS
+- <del>use GEMDOS FAT driver instead of FreeMint VFAT driver</del>
 - <del>upgrade script to upgrade an existing st mint installation</del>
 - <del>add shell script to play music files via /dev/audio</del>
-- add music demo file
+- <del>add music demo file
 - <del>add background image to mono desktop</del>
 
 Target 1.5
