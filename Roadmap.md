@@ -14,7 +14,7 @@ Foundation:
 - <del>replace 128MB disk image with 512MB version, 4 partitions of 127MB</del>
 
 Features:
-- investigate toswin2 bug where `start shell` in greyed out in menu
+- <del>investigate toswin2 bug where `start shell` in greyed out in menu</del>
 - <del>rebase on latest freemint snapshot</del>
 - <del>report `-DOLDTOSFS		use GEMDOS FS instead of real FAT XFS (pending removal)` in FreeMint KERNELDEFS</del>
 - <del>use GEMDOS FAT driver instead of freemint VFAT driver</del>
