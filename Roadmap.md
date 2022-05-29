@@ -42,7 +42,6 @@ Graphical Mode:
 
 Community
 ---------
-- Debian/m68k: report problems about mkfs.vfat -A refusing to create a partion (#hidden does not fit in 16 bits)
 - Freemint: report missing ethernec driver from tree
 - Hatari: propose pull request for documentation on how to access AHDI partitions disk image ( based on http://meta.libera.cc/2018/07/inspecting-atari-st-hard-disk-image.html and mck Makefile)
 - ask Claus Brod about CHBD source code
