@@ -1,3 +1,9 @@
+ST Mint Known bugs and limitations
+==================================
+- when booting with in Color Mode, as the graphical front end is configured for Mono, you will enter a boot loop when starting Xaaes, without ever entering the desktop
+- MegaSTEs are not working, the symptom is a boot screen hanging at the message "Installing BIOS keyboard type"
+
+
 Mint Construction Kit (MCK) Roadmap
 ===================================
 
