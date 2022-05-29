@@ -42,8 +42,7 @@ Build Environment:
 
 Community:
 - Debian/m68k: report problems about mkfs.vfat -A refusing to create a partion (#hidden does not fit in 16 bits)
-- FreeMint/EmuTOS: report findings about logical sector size > 4096 when the partition is larger than 128MB
 - Freemint: report missing ethernec driver from tree
 - Freemint: propose disk image distribution
-- Hatari: improve mount hard disk partition image documentation
+- Hatari: propose pull request for documentation on how to access AHDI partitions disk image (http://meta.libera.cc/2018/07/inspecting-atari-st-hard-disk-image.html)
 - ask Claus Brod about CHBD source code
