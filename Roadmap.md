@@ -7,6 +7,7 @@ ST Mint known bugs and limitations
 Mint Construction Kit (MCK) Roadmap
 ===================================
 
+This project has NO MAINTENANCE INTENDED as most project goals have been reached with ST Mint 1.4
 
 Target 1.4
 ----------
