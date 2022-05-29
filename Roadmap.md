@@ -7,11 +7,6 @@ ST Mint known bugs and limitations
 Mint Construction Kit (MCK) Roadmap
 ===================================
 
-Long term
----------
-
-- use new builds coming from github actions
-- use EmuTos icons with Teradesk
 
 Target 1.4
 ----------
@@ -31,18 +26,22 @@ Target 1.5
 ----------
 - add `nweb` web server
 - replace GNU coreutils with minix utils ?
-
-Graphical Mode:
- - try out oaesis
- - try out myAes
+- create builds with github actions 
+- use EmuTos icons with Teradesk
 
 Build Environment:
  - serial console with hatari
  - serial console with real STE
 
-Community:
+Pie in the sky
+--------------
+Graphical Mode:
+ - try out oaesis
+ - try out myAes
+
+Community
+---------
 - Debian/m68k: report problems about mkfs.vfat -A refusing to create a partion (#hidden does not fit in 16 bits)
 - Freemint: report missing ethernec driver from tree
-- Freemint: propose disk image distribution
 - Hatari: propose pull request for documentation on how to access AHDI partitions disk image ( based on http://meta.libera.cc/2018/07/inspecting-atari-st-hard-disk-image.html and mck Makefile)
 - ask Claus Brod about CHBD source code
