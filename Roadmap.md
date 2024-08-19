@@ -25,6 +25,7 @@ Features:
 
 Target 1.5
 ----------
+- remove oldtosfs, unused graphic modes, increase kernel slices
 - add `nweb` web server
 - replace GNU coreutils with minix utils ?
 - create builds with github actions 
@@ -44,4 +45,3 @@ Community
 ---------
 - Freemint: report missing ethernec driver from tree
 - Hatari: propose pull request for documentation on how to access AHDI partitions disk image ( based on http://meta.libera.cc/2018/07/inspecting-atari-st-hard-disk-image.html and mck Makefile)
-- ask Claus Brod about CHBD source code
