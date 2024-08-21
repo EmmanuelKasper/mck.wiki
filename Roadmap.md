@@ -25,7 +25,7 @@ Features:
 
 Target 1.5
 ----------
-- remove oldtosfs, unused graphic modes, increase kernel slices
+- remove unused graphic modes, increase kernel slices, associate QED with text files if possible
 - add `nweb` web server
 - replace GNU coreutils with minix utils ?
 - create builds with github actions 
