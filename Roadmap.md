@@ -25,7 +25,7 @@ Features:
 
 Target 1.5
 ----------
-- remove unused graphic modes, increase kernel slices, associate QED with text files if possible
+- remove unused graphic modes, increase kernel slices following https://www.atari-forum.com/viewtopic.php?t=40663
 - don't be Posix pedantic, do not require mksh and make to build
 
 Target 1.6
