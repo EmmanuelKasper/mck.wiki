@@ -25,12 +25,14 @@ Features:
 
 Target 1.5
 ----------
-- remove unused graphic modes, increase kernel slices following https://www.atari-forum.com/viewtopic.php?t=40663
+- increase disk size, increase kernel slices following https://www.atari-forum.com/viewtopic.php?t=40663
 - <del>don't be Posix pedantic, do not require mksh and bsd make to build</del>
 - <del>update build environement to Debian 12, available via a vagrant image</del>
 
 Target 1.6
 ----------
+- investigate EmuTOS boot loader
+- investigate using xaaes specific kernel
 - add `nweb` web server
 - replace GNU coreutils with minix utils ?
 - create builds with github actions 
