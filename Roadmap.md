@@ -32,7 +32,7 @@ Target 1.5
 Target 1.6
 ----------
 - investigate EmuTOS boot loader
-- investigate using xaaes specific kernel
+- investigate using xaaes specific kernel module
 - add `nweb` web server
 - replace GNU coreutils with minix utils ?
 - create builds with github actions 
