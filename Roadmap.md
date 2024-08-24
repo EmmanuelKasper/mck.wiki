@@ -25,7 +25,7 @@ Features:
 
 Target 1.5
 ----------
-- increase disk size, increase kernel slices following https://www.atari-forum.com/viewtopic.php?t=40663
+- increase main partition to 512MB, increase kernel slices following https://www.atari-forum.com/viewtopic.php?t=40663
 - <del>don't be Posix pedantic, do not require mksh and bsd make to build</del>
 - <del>update build environement to Debian 12, available via a vagrant image</del>
 
