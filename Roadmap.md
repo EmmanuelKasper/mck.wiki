@@ -4,7 +4,7 @@ ST Mint known bugs and limitations
 - On Hatari and Mist, if using a MegaSTE model,  the boot hangs at "Installing BIOS keyboard type". This can be worked around by renaming MEGASTE\SCC.XDD (for example to SCC.XDX)
 
 
-Mint Construction Kit (MCK) Roadmap
+ST Mint with MCK Roadmap
 ===================================
 
 This project has NO MAINTENANCE INTENDED as most project goals have been reached with ST Mint 1.4
@@ -54,4 +54,4 @@ Graphical Mode:
 Community
 ---------
 - Freemint: report missing ethernec driver from tree
-- Hatari: propose pull request for documentation on how to access AHDI partitions disk image (using Mtree or udiskmount)
+- Hatari: propose pull request for documentation on how to access AHDI partitions disk image (using udiskmount and mtools)
