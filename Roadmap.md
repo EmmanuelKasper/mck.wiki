@@ -25,14 +25,15 @@ Features:
 
 Target 1.5
 ----------
-- increase main partition to 512MB, increase kernel slices following https://www.atari-forum.com/viewtopic.php?t=40663
+- <del> increase kernel slices following https://www.atari-forum.com/viewtopic.php?t=40663 </del>
+- <del> use xaaesst kernel module to remove unused memory mode, which also disables background image</del>
 - <del>don't be Posix pedantic, do not require mksh and bsd make to build</del>
-- <del>update build environement to Debian 12, available via a vagrant image</del>
+- <del>update build environement to Debian 12, also possible via a vagrant image</del>
+80 KB ram saved with EmuTOS in comparaison to previous releases
 
 Target 1.6
 ----------
 - investigate EmuTOS boot loader
-- investigate using xaaes specific kernel module
 - add `nweb` web server
 - replace GNU coreutils with minix utils ?
 - create builds with github actions 
