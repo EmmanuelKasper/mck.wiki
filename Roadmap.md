@@ -26,10 +26,11 @@ Features:
 Target 1.5
 ----------
 - <del> increase kernel slices following https://www.atari-forum.com/viewtopic.php?t=40663 </del>
-- <del> use xaaesst kernel module to remove unused memory mode, which also disables background image</del>
-- <del>don't be Posix pedantic, do not require mksh and bsd make to build</del>
-- <del>update build environement to Debian 12, also possible via a vagrant image</del>
-80 KB ram saved with EmuTOS in comparaison to previous releases
+- <del> use xaaesst kernel module to remove unused memory mode, which also disables background image </del>
+- <del> don't be Posix pedantic, do not require mksh and bsd make to build </del>
+- <del> update to 22/08/2024 FreeMiNT snapshot </del>
+- <del> update build environement to Debian 12, also possible via a vagrant image </del>
+- 80 KB ram saved with EmuTOS in comparaison to previous releases
 
 Target 1.6
 ----------
