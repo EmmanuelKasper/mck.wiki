@@ -9,27 +9,27 @@ ST Mint with MCK Roadmap
 
 This project has NO MAINTENANCE INTENDED as most project goals have been reached with ST Mint 1.4
 
-Target 1.4
+Changelog 1.4
 ----------
 Foundation:
-- <del>copy to card image with mtools</del>
-- <del>replace 128MB disk image with 512MB version, 4 partitions of 127MB</del>
+- copy to card image with mtools
+- replace 128MB disk image with 512MB version, 4 partitions of 127MB
 
 Features:
-- <del>rebase on latest freemint snapshot</del>
-- <del>use GEMDOS FAT driver instead of freemint VFAT driver (reported on https://github.com/freemint/freemint/issues/155) </del>
-- <del>upgrade script to upgrade an existing st mint installation</del>
-- <del>add shell script to play music files via /dev/audio</del>
-- <del>add music demo file
-- <del>add background image to mono desktop</del>
+- rebase on latest freemint snapshot
+- use GEMDOS FAT driver instead of freemint VFAT driver (reported on https://github.com/freemint/freemint/issues/155) 
+- upgrade script to upgrade an existing st mint installation
+- add shell script to play music files via /dev/audio
+- add music demo file
+- add background image to mono desktop
 
-Target 1.5
+Changelog 1.5
 ----------
-- <del> increase kernel slices following https://www.atari-forum.com/viewtopic.php?t=40663 </del>
-- <del> use xaaesst kernel module to remove unused memory mode, which also disables background image </del>
-- <del> don't be Posix pedantic, do not require mksh and bsd make to build </del>
-- <del> update to 22/08/2024 FreeMiNT snapshot </del>
-- <del> update build environement to Debian 12, also possible via a vagrant image </del>
+- increase kernel slices following https://www.atari-forum.com/viewtopic.php?t=40663 
+- use xaaesst kernel module to remove unused memory mode, which also disables background image 
+- don't be Posix pedantic, do not require mksh and bsd make to build 
+- update to 22/08/2024 FreeMiNT snapshot 
+- update build environement to Debian 12, also possible via a vagrant image 
 - 80 KB ram saved with EmuTOS in comparaison to previous releases
 
 Target 1.6
