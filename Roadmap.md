@@ -54,4 +54,4 @@ Graphical Mode:
 Community
 ---------
 - Freemint: report missing ethernec driver from tree
-- Hatari: propose pull request for documentation on how to access AHDI partitions disk image (using udiskmount and mtools)
+- ~~Hatari: propose pull request for documentation on how to access AHDI partitions disk image (using udiskmount and mtools)~~
